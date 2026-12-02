@@ -21,7 +21,7 @@
     "eslint-config-next": "15.5.29",
     "graphql": "^17.0.0",
     "heroicons": "^2.0.17",
-    "next": "15.5.29",
+    "next": "16.5.0",
     "openai": "^7.0.0",
     "postcss": "8.5.33",
 
